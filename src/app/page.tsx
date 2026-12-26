@@ -244,13 +244,13 @@ export default function Home() {
           </h2>
           <p className="mt-3 max-w-3xl text-[14.5px] leading-relaxed text-dim text-pretty serif">
             {t({
-              en: "Renting fragmented SaaS & AI APIs drains $1,663+ and 20 hours every week. After 29 days auditing 79 live tools, however, we packaged the exact 180k-word Reality Sovereignty OS ($29/$49) and 77 self-hosted Node/CLI kits into one $59 bundle—so your margin stays yours with 0% platform cut.",
-              zh: "每月散买各类 SaaS 与 AI 接口，正在白白烧掉 $1,663（¥11,900+）和大量试错时间。耗时 29 天实测 79 款在线工具后，我们把 18 万字《现实主权》数字 OS（¥99/¥199）与 77 套自托管源码包整合成 $59 合辑，所以你能一次性自建并实现 0% 平台抽成。",
+              en: "Don't let fragmented SaaS & 10% platform fees burn $1,739 and 20 hours every week. After 29 days auditing 83 live tools, however, most builders still stitch checkouts by hand—so we packaged the 180k-word Reality Sovereignty OS ($29/$49) and 81 self-hosted kits into one $59 bundle (save $1,680).",
+              zh: "别让散装 SaaS 与 10% 平台抽成每周再烧掉 $1,739（¥12,400+）和 20 小时试错成本。耗时 29 天实测 83 款在线工具后，但是多数独立开发者仍自己重复手写验签，所以我们把 18 万字《现实主权》OS（¥99/¥199）与 81 套自托管源码整合成 $59 合辑（立省 $1,680）。",
             })}
           </p>
           <div className="mt-8 grid grid-cols-1 gap-4 sm:grid-cols-2">
             <a
-              href="https://psyverse.fun/pay?src=hanzi-genesis"
+              href="https://psyverse.fun/pay?src=hanzi-genesis&sku=master"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex flex-col border border-line bg-bg-2 p-6 transition-colors hover:border-cinnabar/60"
@@ -268,33 +268,39 @@ export default function Home() {
                 })}
               </p>
               <span className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-cinnabar-2">
-                {t({ en: "Unlock via psyverse.fun/pay →", zh: "前往数字自贩机解锁 →" })}
+                {t({ en: "Unlock Master Edition (?sku=master) →", zh: "直达 Master 版结账 (?sku=master) →" })}
               </span>
             </a>
             <a
-              href="https://sovereign-ai.psyverse.fun/?src=hanzi-genesis"
+              href="https://psyverse.fun/pay?src=hanzi-genesis&sku=sovereign-ai#arsenal"
               target="_blank"
               rel="noopener noreferrer"
               className="group flex flex-col border border-line bg-bg-2 p-6 transition-colors hover:border-bronze/60"
             >
               <span className="font-mono text-[10px] uppercase tracking-[0.18em] text-bronze-2">
-                {t({ en: "PRODUCTION BUNDLE · $59 VS $1,663", zh: "生产套件 · $59 打包（原价 $1,663）" })}
+                {t({ en: "PRODUCTION BUNDLE · $59 VS $1,739 (SAVE $1,680)", zh: "生产套件 · $59 打包（原价 $1,739，立省 $1,680）" })}
               </span>
               <h3 className="display mt-2 text-[22px] text-bone group-hover:text-bronze-2 transition-colors">
-                {t({ en: "Sovereign AI Hub (79 Tools · 77 Kits)", zh: "Sovereign AI Hub（79 工具 · 77 源码包）" })}
+                {t({ en: "Sovereign AI Hub (83 Tools · 81 Kits)", zh: "Sovereign AI Hub（83 工具 · 81 源码包）" })}
               </h3>
               <p className="mt-2 flex-1 text-[13px] leading-relaxed text-dim">
                 {t({
-                  en: "79 live Base USDC x402 APIs & MCP endpoints plus 77 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
-                  zh: "79 款在线 Base USDC x402 API 与 MCP 端点 + 77 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
+                  en: "83 live Base USDC x402 APIs & MCP endpoints plus 81 self-hosted Node/CLI kits with 5-chain USDC/USDT verification.",
+                  zh: "83 款在线 Base USDC x402 API 与 MCP 端点 + 81 套自托管 Node/CLI 源码包，支持 5 链 USDC/USDT 验签。",
                 })}
               </p>
               <span className="mt-4 font-mono text-[11px] uppercase tracking-[0.14em] text-bronze-2">
-                {t({ en: "Open Sovereign AI Hub →", zh: "进入 Sovereign AI Hub →" })}
+                {t({ en: "Unlock All-81-Kit Bundle (?sku=sovereign-ai) →", zh: "直达 81 件套结账 (?sku=sovereign-ai) →" })}
               </span>
             </a>
           </div>
           <div className="mt-6 flex flex-wrap gap-6 font-mono text-[11px] uppercase tracking-[0.14em] text-mute">
+            <a href="https://sovereign-ai.psyverse.fun/?src=hanzi-genesis" target="_blank" rel="noopener noreferrer" className="hover:text-bone">
+              {t({ en: "83 Live x402 APIs ↗", zh: "83 款在线 x402 工具 ↗" })}
+            </a>
+            <a href="https://psyverse.fun/pay?src=hanzi-genesis&sku=solofoundry#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-bone">
+              {t({ en: "SoloFoundry Starter ↗", zh: "SoloFoundry 启动套件 ↗" })}
+            </a>
             <a href="https://ai-for-money.psyverse.fun/?src=hanzi-genesis" target="_blank" rel="noopener noreferrer" className="hover:text-bone">
               {t({ en: "AI for Money Playbooks ↗", zh: "AI 搞钱实战配方库 ↗" })}
             </a>

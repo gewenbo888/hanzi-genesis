@@ -26,6 +26,10 @@ export default function Footer() {
             <a href="/#structure" className="hover:text-cinnabar-2">{t({ en: "Character structure", zh: "汉字结构" })}</a>
             <a href="/#systems" className="hover:text-cinnabar-2">{t({ en: "The ten systems", zh: "十大体系" })}</a>
             <a href="/#timeline" className="hover:text-cinnabar-2">{t({ en: "Deep-time timeline", zh: "深时间线" })}</a>
+            <a href="https://psyverse.fun/pay?src=hanzi-genesis&sku=master" target="_blank" rel="noopener noreferrer" className="hover:text-cinnabar-2">{t({ en: "Reality Sovereignty ($29/$49)", zh: "《现实主权》自贩机" })}</a>
+            <a href="https://psyverse.fun/pay?src=hanzi-genesis&sku=sovereign-ai#arsenal" target="_blank" rel="noopener noreferrer" className="hover:text-cinnabar-2">{t({ en: "81 AI Kits ($59 · save $1,680)", zh: "81 套 AI 源码 ($59)" })}</a>
+            <a href="https://sovereign-ai.psyverse.fun/?src=hanzi-genesis" target="_blank" rel="noopener noreferrer" className="hover:text-cinnabar-2">{t({ en: "83 Live x402 APIs", zh: "83 款 x402 工具总站" })}</a>
+            <a href="https://psyverse.fun/payment?src=hanzi-genesis" target="_blank" rel="noopener noreferrer" className="hover:text-cinnabar-2">{t({ en: "Settlement", zh: "统一收款" })}</a>
           </div>
         </div>
         <hr className="rule-etched my-8" />
